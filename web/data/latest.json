@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:06:08+00:00",
+ "generated_at": "2026-11-28T20:22:24+00:00",
  "demo": false,
  "stores": [
   {
@@ -27,7 +27,7 @@
    "logo": "logos/oliz.jpg",
    "details": null,
    "enabled": true,
-   "offers": 22,
+   "offers": 18,
    "last_status": "empty",
    "last_error": null,
    "last_success": "2026-11-25T21:50:54+00:00"
@@ -132,7 +132,7 @@
    "logo": "logos/hamrobazar.png",
    "details": null,
    "enabled": true,
-   "offers": 12,
+   "offers": 8,
    "last_status": "empty",
    "last_error": null,
    "last_success": "2026-11-25T22:02:08+00:00"
@@ -596,29 +596,6 @@
    ]
   },
   {
-   "key": "iphone-18-pro|na",
-   "model": "iPhone 18 Pro",
-   "series": "18",
-   "storage_gb": null,
-   "offers": [
-    {
-     "store": "olizstore",
-     "price": 259900,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal",
-     "title": "iPhone 18 Pro",
-     "last_seen": "2026-11-25T21:50:54+00:00",
-     "image": null,
-     "week_ago": 259900
-    }
-   ],
-   "lowest": 259900,
-   "highest": 259900,
-   "image": "images/models/iphone-18-pro.webp",
-   "image_credit": "Image: Apple"
-  },
-  {
    "key": "iphone-18-pro|256",
    "model": "iPhone 18 Pro",
    "series": "18",
@@ -658,17 +635,6 @@
      "week_ago": 259900
     },
     {
-     "store": "olizstore",
-     "price": 259900,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal",
-     "title": "iPhone 18 Pro Burgundy/256GB",
-     "last_seen": "2026-11-25T08:49:24+00:00",
-     "image": "https://cdn2.blanxer.com/uploads/682feff88c633f25b4c7ce32/product_image-apple-iphpne-18-pro-4775.webp",
-     "week_ago": 259900
-    },
-    {
      "store": "evostore",
      "price": 259900,
      "old_price": null,
@@ -677,6 +643,18 @@
      "title": "iPhone 18 Pro",
      "last_seen": "2026-11-25T21:48:58+00:00",
      "image": "https://evostore.com.np/image/cache/catalog/iPhone%2018%20Pro/iPhone_18_Pro_Burgundy_PDP_Image_Position_1_Burgundy_Color__SEA-EN-500x500.jpg",
+     "week_ago": 259900,
+     "storage_assumed": true
+    },
+    {
+     "store": "olizstore",
+     "price": 259900,
+     "old_price": null,
+     "in_stock": true,
+     "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal",
+     "title": "iPhone 18 Pro",
+     "last_seen": "2026-11-25T21:50:54+00:00",
+     "image": null,
      "week_ago": 259900,
      "storage_assumed": true
     }
@@ -797,17 +775,6 @@
      "last_seen": "2026-11-25T21:59:17+00:00",
      "image": "https://admin.macstore.com.np/storage/images/main/1791959395_6acf216351f72.webp",
      "week_ago": 301900
-    },
-    {
-     "store": "olizstore",
-     "price": 301900,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal",
-     "title": "iPhone 18 Pro Glacier/512GB",
-     "last_seen": "2026-11-25T08:49:24+00:00",
-     "image": "https://cdn2.blanxer.com/uploads/682feff88c633f25b4c7ce32/product_image-apple-iphpne-18-pro-1576.webp",
-     "week_ago": 301900
     }
    ],
    "lowest": 301899,
@@ -926,17 +893,6 @@
      "last_seen": "2026-11-25T21:59:17+00:00",
      "image": "https://admin.macstore.com.np/storage/images/main/1791961801_6acf2ac9b254c.jpg",
      "week_ago": 386900
-    },
-    {
-     "store": "olizstore",
-     "price": 386900,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal",
-     "title": "iPhone 18 Pro Burgundy/1TB",
-     "last_seen": "2026-11-25T08:49:24+00:00",
-     "image": "https://cdn2.blanxer.com/uploads/682feff88c633f25b4c7ce32/product_image-apple-iphpne-18-pro-4775.webp",
-     "week_ago": 386900
     }
    ],
    "lowest": 386899,
@@ -1043,17 +999,6 @@
      "title": "iPhone 18 Pro — Burgundy — 2TB",
      "last_seen": "2026-11-25T21:58:49+00:00",
      "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a185e0-859d-7f30-ad22-88fd60258b17/iphone%2018%20pro%20series%20all%20colors.jpg",
-     "week_ago": 513900
-    },
-    {
-     "store": "olizstore",
-     "price": 513900,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal",
-     "title": "iPhone 18 Pro Burgundy/2TB",
-     "last_seen": "2026-11-25T08:49:24+00:00",
-     "image": "https://cdn2.blanxer.com/uploads/682feff88c633f25b4c7ce32/product_image-apple-iphpne-18-pro-4775.webp",
      "week_ago": 513900
     }
    ],
@@ -1274,15 +1219,6 @@
    "lowest": 472900,
    "highest": 472900,
    "image": "images/models/iphone-duo.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 410000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-duo-in-al-du/54B9BEDD-FA0F-4B12-84FB-BD89DCD91956",
-     "title": "Iphone Duo (storage not stated)",
-     "last_seen": "2026-11-25T09:01:21+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -2084,15 +2020,6 @@
    "lowest": 221299,
    "highest": 221299,
    "image": "images/models/iphone-17-pro.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 190999,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/i-phone-17-pro-256gb-in-pa-rg/FF3E8120-4FCE-4DC2-9C1E-E6A23ADA1729",
-     "title": "I Phone 17 Pro 256gb> 17 Pro 17 Pro 17 Pro 17 Pro",
-     "last_seen": "2026-11-25T09:01:21+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -4040,15 +3967,6 @@
    "lowest": 146099,
    "highest": 146599,
    "image": "images/models/iphone-16.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 145000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/i-phone-16-brand-new-not-useable-fresh-usa-in-la-ur/50D0F075-744B-4078-A141-D78A17F6C564",
-     "title": "i phone 16 brand new not useable fresh from USA, (storage not stated)",
-     "last_seen": "2026-11-25T09:01:21+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -5139,15 +5057,6 @@
    "lowest": 127499,
    "highest": 127499,
    "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc359-20bc-75e3-8ea2-5dda4b47aff0/iPhone%2015%20Blue.jpg",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 115000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/i-phone-15-128-in-ne-ng/6751E333-F18E-4A71-BF86-68E84959DD31",
-     "title": "I phone 15 128",
-     "last_seen": "2026-11-25T09:01:21+00:00"
-    }
-   ],
    "colours": [
     {
      "colour": "Black",
