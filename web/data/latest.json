@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:48:34+00:00",
+ "generated_at": "2026-12-04T08:07:32+00:00",
  "demo": false,
  "stores": [
   {
@@ -139,35 +139,7 @@
   }
  ],
  "variants": [],
- "drops": [
-  {
-   "variant": "iphone-17-pro-max|1024",
-   "model": "iPhone 17 Pro Max",
-   "storage_gb": 1024,
-   "store": "hukut",
-   "from": 330999,
-   "to": 327099,
-   "at": "2026-11-19T08:59:29+00:00"
-  },
-  {
-   "variant": "iphone-17-pro-max|256",
-   "model": "iPhone 17 Pro Max",
-   "storage_gb": 256,
-   "store": "hukut",
-   "from": 248999,
-   "to": 242499,
-   "at": "2026-11-19T08:59:29+00:00"
-  },
-  {
-   "variant": "iphone-17-pro-max|512",
-   "model": "iPhone 17 Pro Max",
-   "storage_gb": 512,
-   "store": "hukut",
-   "from": 289999,
-   "to": 284599,
-   "at": "2026-11-19T08:59:29+00:00"
-  }
- ],
+ "drops": [],
  "alerts_url": null,
  "contact_email": "contact@sastorate.com"
 }
