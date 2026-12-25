@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:12:56+00:00",
+ "generated_at": "2026-12-25T23:09:57+00:00",
  "demo": false,
  "stores": [
   {
@@ -132,7 +132,7 @@
    "logo": "logos/hamrobazar.png",
    "details": null,
    "enabled": true,
-   "offers": 11,
+   "offers": 10,
    "last_status": "empty",
    "last_error": null,
    "last_success": "2026-12-23T23:28:46+00:00"
@@ -7020,15 +7020,6 @@
    "lowest": 145999,
    "highest": 148300,
    "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc359-20bc-75e3-8ea2-5dda4b47aff0/iPhone%2015%20Blue.jpg",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 115000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/i-phone-15-128-in-ne-ng/6751E333-F18E-4A71-BF86-68E84959DD31",
-     "title": "I phone 15 128",
-     "last_seen": "2026-12-22T14:40:00+00:00"
-    }
-   ],
    "colours": [
     {
      "colour": "Black",
