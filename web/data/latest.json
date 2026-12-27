@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:06:41+00:00",
+ "generated_at": "2026-12-27T06:03:52+00:00",
  "demo": false,
  "stores": [
   {
@@ -57,7 +57,7 @@
    "logo": "logos/Hukut.jpeg",
    "details": null,
    "enabled": true,
-   "offers": 68,
+   "offers": 0,
    "last_status": "empty",
    "last_error": null,
    "last_success": "2026-12-23T23:19:55+00:00"
@@ -102,7 +102,7 @@
    "logo": "logos/gag.jpg",
    "details": null,
    "enabled": true,
-   "offers": 27,
+   "offers": 0,
    "last_status": "error",
    "last_error": "failed: https://gag-nepal.com/ (HTTPSConnectionPool(host='gag-nepal.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 402 Payment Required'))))",
    "last_success": "2026-12-23T23:24:23+00:00"
@@ -117,7 +117,7 @@
    "logo": "logos/macstore.jpg",
    "details": null,
    "enabled": true,
-   "offers": 17,
+   "offers": 0,
    "last_status": "error",
    "last_error": "failed: https://www.macstore.com.np/ (HTTPSConnectionPool(host='www.macstore.com.np', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 402 Payment Required'))))",
    "last_success": "2026-12-23T23:24:40+00:00"
@@ -132,7 +132,7 @@
    "logo": "logos/hamrobazar.png",
    "details": null,
    "enabled": true,
-   "offers": 9,
+   "offers": 0,
    "last_status": "empty",
    "last_error": null,
    "last_success": "2026-12-23T23:28:46+00:00"
@@ -146,17 +146,6 @@
    "storage_gb": 256,
    "offers": [
     {
-     "store": "hukut",
-     "price": 272899,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal",
-     "title": "Apple iPhone 18 Pro Max – Black, 12/256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-max-price-in-nepal",
-     "week_ago": 279899
-    },
-    {
      "store": "fatafatsewa",
      "price": 272900,
      "old_price": 279999,
@@ -165,17 +154,6 @@
      "title": "iPhone 18 Pro Max 256GB",
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": null,
-     "week_ago": 279900
-    },
-    {
-     "store": "gagstore",
-     "price": 272900,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/iphone-18-pro-max",
-     "title": "iPhone 18 Pro Max — Burgundy — 256GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632d-8b0f-755b-bfd7-023e24a0b373/iphone%2018%20pro%20series%20all%20colors.webp",
      "week_ago": 279900
     },
     {
@@ -203,58 +181,25 @@
      "storage_assumed": true
     }
    ],
-   "lowest": 272899,
+   "lowest": 272900,
    "highest": 272900,
    "image": "images/models/iphone-18-pro-max.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 235500,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-18-pro-max-256-gb-brand-new-sealpack-in-ks-du/724A0D1C-EF26-40D8-8938-F02CAC955EE1",
-     "title": "🔥 iPhone 18 pro max 256 gb( brand new Sealpack",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
      "colour": "Black",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 272899,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 272900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-price-in-nepal?variant=1033"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 272900,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
     {
      "colour": "Burgundy",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 272899,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 272900,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": true,
@@ -271,30 +216,10 @@
        "in_stock": true,
        "price": 272900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-price-in-nepal?variant=1034"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 272899,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 272900,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 235000,
-    "median": 260000,
-    "high": 260000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-18-pro-max|512",
@@ -302,17 +227,6 @@
    "series": "18",
    "storage_gb": 512,
    "offers": [
-    {
-     "store": "hukut",
-     "price": 314499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal",
-     "title": "Apple iPhone 18 Pro Max – 12/512GB, Burgundy",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-max-price-in-nepal",
-     "week_ago": 322899
-    },
     {
      "store": "fatafatsewa",
      "price": 314500,
@@ -323,42 +237,11 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": null,
      "week_ago": 322900
-    },
-    {
-     "store": "gagstore",
-     "price": 314500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-18-pro-max",
-     "title": "iPhone 18 Pro Max — Burgundy — 512GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632d-8b0f-755b-bfd7-023e24a0b373/iphone%2018%20pro%20series%20all%20colors.webp",
-     "week_ago": 322900
-    },
-    {
-     "store": "macstore",
-     "price": 314500,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-18-pro-max-512gb-price-in-nepal",
-     "title": "iPhone 18 Pro Max 512GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1791962715_6acf2e5b06a47.jpg",
-     "week_ago": 322900
     }
    ],
-   "lowest": 314499,
+   "lowest": 314500,
    "highest": 314500,
    "image": "images/models/iphone-18-pro-max.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 274999,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-18-pro-max-512-in-go-du/9502DCB8-C128-46C7-B7CA-D47F061CDD2C",
-     "title": "iphone 18 pro max 512",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -369,18 +252,6 @@
        "in_stock": true,
        "price": 314500,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-512gb-price-in-nepal?variant=1061"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 314499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 314500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
@@ -392,18 +263,6 @@
        "in_stock": true,
        "price": 314500,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-512gb-price-in-nepal?variant=1059"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 314499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 314500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
@@ -415,30 +274,10 @@
        "in_stock": true,
        "price": 314500,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-512gb-price-in-nepal?variant=1062"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 314499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 314500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 235000,
-    "median": 260000,
-    "high": 260000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-18-pro-max|1024",
@@ -456,43 +295,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": null,
      "week_ago": 407900
-    },
-    {
-     "store": "hukut",
-     "price": 397499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal",
-     "title": "Apple iPhone 18 Pro Max – 12/1TB, Burgundy",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-max-price-in-nepal",
-     "week_ago": 407899
-    },
-    {
-     "store": "gagstore",
-     "price": 397500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-18-pro-max",
-     "title": "iPhone 18 Pro Max — Burgundy — 1TB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632d-8b0f-755b-bfd7-023e24a0b373/iphone%2018%20pro%20series%20all%20colors.webp",
-     "week_ago": 407900
-    },
-    {
-     "store": "macstore",
-     "price": 397500,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-18-pro-max-1tb-price-in-nepal",
-     "title": "iPhone 18 Pro Max 1TB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1791964675_6acf3603e4e2a.jpg",
-     "week_ago": 407900
     }
    ],
    "lowest": 397499,
-   "highest": 397500,
+   "highest": 397499,
    "image": "images/models/iphone-18-pro-max.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -504,18 +310,6 @@
        "in_stock": true,
        "price": 397499,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-1tb-price-in-nepal?variant=1069"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 397499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 397500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
@@ -527,18 +321,6 @@
        "in_stock": true,
        "price": 397499,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-1tb-price-in-nepal?variant=1067"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 397499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 397500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
@@ -550,30 +332,10 @@
        "in_stock": true,
        "price": 397499,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-1tb-price-in-nepal?variant=1070"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 397499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 397500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 235000,
-    "median": 260000,
-    "high": 260000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-18-pro-max|2048",
@@ -581,28 +343,6 @@
    "series": "18",
    "storage_gb": 2048,
    "offers": [
-    {
-     "store": "hukut",
-     "price": 521499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal",
-     "title": "Apple iPhone 18 Pro Max – 12/2TB, Burgundy",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-max-price-in-nepal",
-     "week_ago": 534899
-    },
-    {
-     "store": "gagstore",
-     "price": 521500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-18-pro-max",
-     "title": "iPhone 18 Pro Max — Burgundy — 2TB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632d-8b0f-755b-bfd7-023e24a0b373/iphone%2018%20pro%20series%20all%20colors.webp",
-     "week_ago": 534900
-    },
     {
      "store": "fatafatsewa",
      "price": 534900,
@@ -615,7 +355,7 @@
      "week_ago": 534900
     }
    ],
-   "lowest": 521499,
+   "lowest": 534900,
    "highest": 534900,
    "image": "images/models/iphone-18-pro-max.webp",
    "image_credit": "Image: Apple",
@@ -628,18 +368,6 @@
        "in_stock": true,
        "price": 534900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-2tb-price-in-nepal?variant=1065"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 521499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 521500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
@@ -651,18 +379,6 @@
        "in_stock": true,
        "price": 534900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-2tb-price-in-nepal?variant=1063"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 521499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 521500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     },
@@ -674,30 +390,10 @@
        "in_stock": true,
        "price": 534900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-max-2tb-price-in-nepal?variant=1066"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 521499,
-       "url": "https://hukut.com/apple-iphone-18-pro-max-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 521500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro-max"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 235000,
-    "median": 260000,
-    "high": 260000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-18-pro|256",
@@ -714,28 +410,6 @@
      "title": "iPhone 18 Pro 256GB",
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": null,
-     "week_ago": 259900
-    },
-    {
-     "store": "hukut",
-     "price": 252499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal",
-     "title": "Apple iPhone 18 Pro – Glacier, 12/256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-price-in-nepal",
-     "week_ago": 259899
-    },
-    {
-     "store": "gagstore",
-     "price": 252500,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/iphone-18-pro",
-     "title": "iPhone 18 Pro — Burgundy — 256GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633e-91ff-7052-9852-d61ca80cc5a1/iphone%2018%20pro%20series%20all%20colors.webp",
      "week_ago": 259900
     },
     {
@@ -765,15 +439,6 @@
    "lowest": 252498,
    "highest": 252500,
    "image": "images/models/iphone-18-pro.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 229000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/new-iphone-18-pro-sealed-box-us-set-in-ha-sh/60EC18C3-069A-44FB-8CBC-E61715661FF5",
-     "title": "New iPhone 18 pro sealed box US set (storage not stated)",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -790,36 +455,12 @@
        "in_stock": true,
        "price": 252500,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-18-pro-256gb-price-in-nepal?variant=1018"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 252499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 252500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       }
      ]
     },
     {
      "colour": "Burgundy",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 252499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 252500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
-      },
       {
        "store": "olizstore",
        "in_stock": true,
@@ -838,22 +479,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 252499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 252500,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-18-pro-256gb-price-in-nepal?variant=1019"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 252500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -872,28 +501,6 @@
    "storage_gb": 512,
    "offers": [
     {
-     "store": "hukut",
-     "price": 293899,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal",
-     "title": "Apple iPhone 18 Pro – 12/512GB, Burgundy",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-price-in-nepal",
-     "week_ago": 301899
-    },
-    {
-     "store": "macstore",
-     "price": 293899,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-18-pro-512gb-price-in-nepal",
-     "title": "iPhone 18 Pro 512GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1791959395_6acf216351f72.webp",
-     "week_ago": 301900
-    },
-    {
      "store": "olizstore",
      "price": 293899,
      "old_price": null,
@@ -902,17 +509,6 @@
      "title": "iPhone 18 Pro Glacier/512GB",
      "last_seen": "2026-12-24T06:20:57+00:00",
      "image": "https://cdn2.blanxer.com/uploads/682feff88c633f25b4c7ce32/product_image-apple-iphpne-18-pro-1576.webp",
-     "week_ago": 301900
-    },
-    {
-     "store": "gagstore",
-     "price": 293900,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-18-pro",
-     "title": "iPhone 18 Pro — Burgundy — 512GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633e-91ff-7052-9852-d61ca80cc5a1/iphone%2018%20pro%20series%20all%20colors.webp",
      "week_ago": 301900
     },
     {
@@ -936,12 +532,6 @@
      "colour": "Black",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 293899,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "olizstore",
        "in_stock": true,
        "price": 293899,
@@ -952,24 +542,12 @@
        "in_stock": true,
        "price": 301900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-512gb-price-in-nepal?variant=1045"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 293900,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       }
      ]
     },
     {
      "colour": "Burgundy",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 293899,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": true,
@@ -981,24 +559,12 @@
        "in_stock": false,
        "price": 293899,
        "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 293900,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       }
      ]
     },
     {
      "colour": "Silver",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 293899,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": true,
@@ -1010,12 +576,6 @@
        "in_stock": false,
        "price": 293899,
        "url": "https://www.olizstore.com/iphone-18-pro-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 293900,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       }
      ]
     }
@@ -1027,39 +587,6 @@
    "series": "18",
    "storage_gb": 1024,
    "offers": [
-    {
-     "store": "hukut",
-     "price": 376499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal",
-     "title": "Apple iPhone 18 Pro – Burgundy, 12/1TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-price-in-nepal",
-     "week_ago": 386899
-    },
-    {
-     "store": "gagstore",
-     "price": 376500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-18-pro",
-     "title": "iPhone 18 Pro — Burgundy — 1TB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633e-91ff-7052-9852-d61ca80cc5a1/iphone%2018%20pro%20series%20all%20colors.webp",
-     "week_ago": 386900
-    },
-    {
-     "store": "macstore",
-     "price": 376500,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-18-pro-1tb-price-in-nepal",
-     "title": "iPhone 18 Pro 1TB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1791961801_6acf2ac9b254c.jpg",
-     "week_ago": 386900
-    },
     {
      "store": "olizstore",
      "price": 376500,
@@ -1083,7 +610,7 @@
      "week_ago": 386900
     }
    ],
-   "lowest": 376499,
+   "lowest": 376500,
    "highest": 386900,
    "image": "images/models/iphone-18-pro.webp",
    "image_credit": "Image: Apple",
@@ -1092,22 +619,10 @@
      "colour": "Black",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 376499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 386900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-1tb-price-in-nepal?variant=1049"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 376500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -1121,22 +636,10 @@
      "colour": "Burgundy",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 376499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 386900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-1tb-price-in-nepal?variant=1047"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 376500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -1150,22 +653,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 376499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 386900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-1tb-price-in-nepal?variant=1050"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 376500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -1183,28 +674,6 @@
    "series": "18",
    "storage_gb": 2048,
    "offers": [
-    {
-     "store": "hukut",
-     "price": 500499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal",
-     "title": "Apple iPhone 18 Pro – 12/2TB, Burgundy",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-18-pro-price-in-nepal",
-     "week_ago": 513899
-    },
-    {
-     "store": "gagstore",
-     "price": 500500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-18-pro",
-     "title": "iPhone 18 Pro — Burgundy — 2TB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633e-91ff-7052-9852-d61ca80cc5a1/iphone%2018%20pro%20series%20all%20colors.webp",
-     "week_ago": 513900
-    },
     {
      "store": "olizstore",
      "price": 500500,
@@ -1228,7 +697,7 @@
      "week_ago": 513900
     }
    ],
-   "lowest": 500499,
+   "lowest": 500500,
    "highest": 513900,
    "image": "images/models/iphone-18-pro.webp",
    "image_credit": "Image: Apple",
@@ -1237,22 +706,10 @@
      "colour": "Black",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 500499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 513900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-2tb-price-in-nepal?variant=1053"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 500500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -1266,22 +723,10 @@
      "colour": "Burgundy",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 500499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 513900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-2tb-price-in-nepal?variant=1051"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 500500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -1295,22 +740,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 500499,
-       "url": "https://hukut.com/apple-iphone-18-pro-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 513900,
        "url": "https://fatafatsewa.com/product-detail/iphone-18-pro-2tb-price-in-nepal?variant=1054"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 500500,
-       "url": "https://gag-nepal.com/products/iphone-18-pro"
       },
       {
        "store": "olizstore",
@@ -1329,17 +762,6 @@
    "storage_gb": 256,
    "offers": [
     {
-     "store": "hukut",
-     "price": 419499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-duo-price-in-nepal",
-     "title": "Apple iPhone Duo – 12/256GB, Star White",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-duo-price-in-nepal",
-     "week_ago": 430000
-    },
-    {
      "store": "fatafatsewa",
      "price": 419500,
      "old_price": 430900,
@@ -1349,17 +771,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": null,
      "week_ago": null
-    },
-    {
-     "store": "gagstore",
-     "price": 419500,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/apple-iphone-duo",
-     "title": "Apple iPhone Duo — Night Sky — 256GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633f-5d98-7f0b-9c99-12285b2f8974/a2-30.webp",
-     "week_ago": 430900
     },
     {
      "store": "olizstore",
@@ -1385,18 +796,9 @@
      "storage_assumed": true
     }
    ],
-   "lowest": 419499,
+   "lowest": 419500,
    "highest": 419500,
    "image": "images/models/iphone-duo.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 378000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-duo-in-sw-ur/9850EA1F-FEEF-4CE1-B955-B37DB9C1FFF8",
-     "title": "iphone Duo (storage not stated)",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -1407,18 +809,6 @@
        "in_stock": true,
        "price": 419500,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-duo-price-in-nepal?variant=1012"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 419499,
-       "url": "https://hukut.com/apple-iphone-duo-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 419500,
-       "url": "https://gag-nepal.com/products/apple-iphone-duo"
       },
       {
        "store": "olizstore",
@@ -1437,39 +827,6 @@
    "storage_gb": 512,
    "offers": [
     {
-     "store": "hukut",
-     "price": 460999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-duo-price-in-nepal",
-     "title": "Apple iPhone Duo – 12/512GB, Star White",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-duo-price-in-nepal",
-     "week_ago": 472900
-    },
-    {
-     "store": "gagstore",
-     "price": 461000,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/apple-iphone-duo",
-     "title": "Apple iPhone Duo — Night Sky — 512GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633f-5d98-7f0b-9c99-12285b2f8974/a2-30.webp",
-     "week_ago": 472900
-    },
-    {
-     "store": "macstore",
-     "price": 461000,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/apple-iphone-duo-512gb-price-in-nepal",
-     "title": "Apple iPhone Duo 512GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1793779386_6aeae6ba61086.webp",
-     "week_ago": 472900
-    },
-    {
      "store": "olizstore",
      "price": 461000,
      "old_price": null,
@@ -1481,35 +838,14 @@
      "week_ago": 472900
     }
    ],
-   "lowest": 460999,
+   "lowest": 461000,
    "highest": 461000,
    "image": "images/models/iphone-duo.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 430000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-duo-512gb-us-version-star-white-sealed-in-ma-du/15A2C231-88C5-4075-91EF-B514D73CADDF",
-     "title": "Iphone Duo 512GB US Version Star White(Sealed)",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 460999,
-       "url": "https://hukut.com/apple-iphone-duo-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 461000,
-       "url": "https://gag-nepal.com/products/apple-iphone-duo"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
@@ -1527,39 +863,6 @@
    "storage_gb": 1024,
    "offers": [
     {
-     "store": "hukut",
-     "price": 543499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-duo-price-in-nepal",
-     "title": "Apple iPhone Duo – 12/1TB, Star White",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-duo-price-in-nepal",
-     "week_ago": 557900
-    },
-    {
-     "store": "gagstore",
-     "price": 543500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/apple-iphone-duo",
-     "title": "Apple iPhone Duo — Night Sky — 1TB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633f-5d98-7f0b-9c99-12285b2f8974/a2-30.webp",
-     "week_ago": 557900
-    },
-    {
-     "store": "macstore",
-     "price": 543500,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/apple-iphone-duo-1tb-price-in-nepal",
-     "title": "Apple iPhone Duo 1TB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1793779102_6aeae59ea6206.webp",
-     "week_ago": 557900
-    },
-    {
      "store": "olizstore",
      "price": 543500,
      "old_price": null,
@@ -1571,7 +874,7 @@
      "week_ago": 557900
     }
    ],
-   "lowest": 543499,
+   "lowest": 543500,
    "highest": 543500,
    "image": "images/models/iphone-duo.webp",
    "image_credit": "Image: Apple",
@@ -1579,18 +882,6 @@
     {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 543499,
-       "url": "https://hukut.com/apple-iphone-duo-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 543500,
-       "url": "https://gag-nepal.com/products/apple-iphone-duo"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
@@ -1608,28 +899,6 @@
    "storage_gb": 2048,
    "offers": [
     {
-     "store": "hukut",
-     "price": 667899,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-duo-price-in-nepal",
-     "title": "Apple iPhone Duo – Star White, 12/2TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-duo-price-in-nepal",
-     "week_ago": 684900
-    },
-    {
-     "store": "gagstore",
-     "price": 667900,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/apple-iphone-duo",
-     "title": "Apple iPhone Duo — Night Sky — 2TB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633f-5d98-7f0b-9c99-12285b2f8974/a2-30.webp",
-     "week_ago": 684900
-    },
-    {
      "store": "olizstore",
      "price": 667900,
      "old_price": null,
@@ -1641,7 +910,7 @@
      "week_ago": 684900
     }
    ],
-   "lowest": 667899,
+   "lowest": 667900,
    "highest": 667900,
    "image": "images/models/iphone-duo.webp",
    "image_credit": "Image: Apple",
@@ -1649,18 +918,6 @@
     {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 667899,
-       "url": "https://hukut.com/apple-iphone-duo-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 667900,
-       "url": "https://gag-nepal.com/products/apple-iphone-duo"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
@@ -1700,39 +957,6 @@
      "week_ago": null
     },
     {
-     "store": "gagstore",
-     "price": 235399,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/iphone-17-pro-max",
-     "title": "iPhone 17 Pro Max — 256GB — Deep Blue",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632c-dcca-7617-8ede-3e1682660d2b/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 242499
-    },
-    {
-     "store": "hukut",
-     "price": 235399,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-17-pro-max",
-     "title": "Apple iPhone 17 Pro Max – Silver, 12/256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro-max",
-     "week_ago": 242499
-    },
-    {
-     "store": "macstore",
-     "price": 235399,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/buy-iphone-17-pro-max-256-gb-price-in-nepal",
-     "title": "iPhone 17 Pro Max 256 GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762247810_6909c482b1911.webp",
-     "week_ago": 242499
-    },
-    {
      "store": "olizstore",
      "price": 235399,
      "old_price": null,
@@ -1747,15 +971,6 @@
    "lowest": 235399,
    "highest": 235399,
    "image": "images/models/iphone-17-pro-max.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 180000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-17-pro-max-in-ga-du/1370C247-1322-4330-AB5E-A0A2C02E71C1",
-     "title": "iphone 17 pro max (storage not stated)",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -1773,22 +988,10 @@
      "colour": "Cosmic Orange",
      "stores": [
       {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 235399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": true,
        "price": 235399,
        "url": "https://www.olizstore.com/iphone-17-pro-max-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 235399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
       }
      ]
     },
@@ -1796,22 +999,10 @@
      "colour": "Deep Blue",
      "stores": [
       {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 235399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": true,
        "price": 235399,
        "url": "https://www.olizstore.com/iphone-17-pro-max-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 235399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
       }
      ]
     },
@@ -1830,12 +1021,6 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 235399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": true,
        "price": 235399,
@@ -1846,24 +1031,10 @@
        "in_stock": true,
        "price": 235399,
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-max-price-in-nepal?variant=776"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 235399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 11,
-    "low": 175999,
-    "median": 185000,
-    "high": 189999,
-    "all_sizes": false
-   }
+   ]
   },
   {
    "key": "iphone-17-pro-max|512",
@@ -1881,39 +1052,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4700/iphone-17-pro-max-comic-orange-d1u6.jpg",
      "week_ago": null
-    },
-    {
-     "store": "gagstore",
-     "price": 276399,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/iphone-17-pro-max",
-     "title": "iPhone 17 Pro Max — 512GB — Cosmic Orange",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632c-dcca-7617-8ede-3e1682660d2b/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 284599
-    },
-    {
-     "store": "hukut",
-     "price": 276399,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17-pro-max",
-     "title": "Apple iPhone 17 Pro Max – 12/512GB, Deep Blue",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro-max",
-     "week_ago": 284599
-    },
-    {
-     "store": "macstore",
-     "price": 276399,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/buy-iphone-17-pro-max-512-gb-price-in-nepal",
-     "title": "iPhone 17 Pro Max 512 GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762322204_690ae71c1e6d7.webp",
-     "week_ago": 284599
     },
     {
      "store": "olizstore",
@@ -1944,29 +1082,6 @@
      ]
     },
     {
-     "colour": "Cosmic Orange",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 276399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 276399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "olizstore",
-       "in_stock": false,
-       "price": 276399,
-       "url": "https://www.olizstore.com/iphone-17-pro-max-price-in-nepal"
-      }
-     ]
-    },
-    {
      "colour": "Orange",
      "stores": [
       {
@@ -1987,17 +1102,16 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-max-512gb-price-in-nepal?variant=779"
       },
       {
-       "store": "hukut",
+       "store": "olizstore",
        "in_stock": false,
        "price": 276399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 276399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
+       "url": "https://www.olizstore.com/iphone-17-pro-max-price-in-nepal"
+      }
+     ]
+    },
+    {
+     "colour": "Cosmic Orange",
+     "stores": [
       {
        "store": "olizstore",
        "in_stock": false,
@@ -2010,18 +1124,6 @@
      "colour": "Deep Blue",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 276399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 276399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 276399,
@@ -2029,15 +1131,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 195000,
-    "median": 210000,
-    "high": 210000,
-    "all_sizes": false
-   }
+   ]
   },
   {
    "key": "iphone-17-pro-max|1024",
@@ -2055,28 +1149,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4701/iphone-17-pro-max-comic-orange-5scm.jpg",
      "week_ago": null
-    },
-    {
-     "store": "gagstore",
-     "price": 317599,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-pro-max",
-     "title": "iPhone 17 Pro Max — 1TB — Deep Blue",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632c-dcca-7617-8ede-3e1682660d2b/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 327099
-    },
-    {
-     "store": "hukut",
-     "price": 317599,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17-pro-max",
-     "title": "Apple iPhone 17 Pro Max – 12/1TB, Deep Blue",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro-max",
-     "week_ago": 327099
     },
     {
      "store": "olizstore",
@@ -2127,18 +1199,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-max-1tb-price-in-nepal?variant=782"
       },
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 317599,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 317599,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 317599,
@@ -2149,18 +1209,6 @@
     {
      "colour": "Cosmic Orange",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 317599,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 317599,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
@@ -2173,18 +1221,6 @@
      "colour": "Deep Blue",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 317599,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 317599,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 317599,
@@ -2192,15 +1228,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 23,
-    "low": 180000,
-    "median": 188500,
-    "high": 190000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-17-pro-max|2048",
@@ -2208,28 +1236,6 @@
    "series": "17",
    "storage_gb": 2048,
    "offers": [
-    {
-     "store": "gagstore",
-     "price": 399399,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-pro-max",
-     "title": "iPhone 17 Pro Max — 2TB — Deep Blue",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2632c-dcca-7617-8ede-3e1682660d2b/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 411399
-    },
-    {
-     "store": "hukut",
-     "price": 399399,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17-pro-max",
-     "title": "Apple iPhone 17 Pro Max – Deep Blue, 12/2TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro-max",
-     "week_ago": 411397
-    },
     {
      "store": "olizstore",
      "price": 399399,
@@ -2290,18 +1296,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-max-2tb-price-in-nepal?variant=928"
       },
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 399399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 399399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 399399,
@@ -2312,18 +1306,6 @@
     {
      "colour": "Cosmic Orange",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 399399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 399399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
@@ -2336,18 +1318,6 @@
      "colour": "Deep Blue",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 399399,
-       "url": "https://hukut.com/apple-iphone-17-pro-max"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 399399,
-       "url": "https://gag-nepal.com/products/iphone-17-pro-max"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 399399,
@@ -2355,15 +1325,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 23,
-    "low": 180000,
-    "median": 188500,
-    "high": 190000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-17-pro|256",
@@ -2371,39 +1333,6 @@
    "series": "17",
    "storage_gb": 256,
    "offers": [
-    {
-     "store": "gagstore",
-     "price": 214999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-pro",
-     "title": "iPhone 17 Pro — 256GB — Cosmic Orange",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a26334-9f81-7bea-a9e2-0c3a9f70cfd7/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 221299
-    },
-    {
-     "store": "hukut",
-     "price": 214999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17-pro",
-     "title": "Apple iPhone 17 Pro – Deep Blue, 12/256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro",
-     "week_ago": 221299
-    },
-    {
-     "store": "macstore",
-     "price": 214999,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iPhone-17-Pro-256gb-Price-in-Nepal",
-     "title": "iPhone 17 Pro 256 GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762241226_6909aaca1e8ed.webp",
-     "week_ago": 221299
-    },
     {
      "store": "olizstore",
      "price": 214999,
@@ -2430,15 +1359,6 @@
    "lowest": 214999,
    "highest": 221299,
    "image": "images/models/iphone-17-pro.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 157500,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-17-pro-256-white-100-in-na-du/483A6850-8551-47D1-BE1C-9178FA370568",
-     "title": "Iphone 17 pro 256 White 100%",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
@@ -2460,18 +1380,6 @@
        "in_stock": true,
        "price": 214999,
        "url": "https://www.olizstore.com/apple-iphone-17-pro-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214999,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 214999,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
       }
      ]
     },
@@ -2496,18 +1404,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-256gb?variant=791"
       },
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214999,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 214999,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 214999,
@@ -2519,18 +1415,6 @@
      "colour": "Cosmic Orange",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214999,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 214999,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 214999,
@@ -2538,15 +1422,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 6,
-    "low": 146500,
-    "median": 153000,
-    "high": 161500,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-17-pro|512",
@@ -2554,39 +1430,6 @@
    "series": "17",
    "storage_gb": 512,
    "offers": [
-    {
-     "store": "gagstore",
-     "price": 255899,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-pro",
-     "title": "iPhone 17 Pro — 512GB — Deep Blue",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a26334-9f81-7bea-a9e2-0c3a9f70cfd7/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 263599
-    },
-    {
-     "store": "hukut",
-     "price": 255899,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17-pro",
-     "title": "Apple iPhone 17 Pro – 12/512GB, Deep Blue",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro",
-     "week_ago": 263598
-    },
-    {
-     "store": "macstore",
-     "price": 255899,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iPhone-17-Pro-512GB-Price-in-Nepal",
-     "title": "iPhone 17 Pro 512 GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762242138_6909ae5a877b1.webp",
-     "week_ago": 263599
-    },
     {
      "store": "olizstore",
      "price": 255899,
@@ -2647,18 +1490,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-512gb-price-in-nepal?variant=788"
       },
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 255899,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 255899,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 255899,
@@ -2669,18 +1500,6 @@
     {
      "colour": "Cosmic Orange",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 255899,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 255899,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
@@ -2693,18 +1512,6 @@
      "colour": "Deep Blue",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 255899,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 255899,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 255899,
@@ -2712,15 +1519,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 6,
-    "low": 146500,
-    "median": 153000,
-    "high": 161500,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-17-pro|1024",
@@ -2728,28 +1527,6 @@
    "series": "17",
    "storage_gb": 1024,
    "offers": [
-    {
-     "store": "gagstore",
-     "price": 296799,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-pro",
-     "title": "iPhone 17 Pro — 1TB — Deep Blue",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a26334-9f81-7bea-a9e2-0c3a9f70cfd7/iPhone-17-pro-max-all-colors.webp",
-     "week_ago": 305699
-    },
-    {
-     "store": "hukut",
-     "price": 296799,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17-pro",
-     "title": "Apple iPhone 17 Pro – 12/1TB, Deep Blue",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17-pro",
-     "week_ago": 305699
-    },
     {
      "store": "fatafatsewa",
      "price": 305699,
@@ -2760,20 +1537,9 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4702/iphone-17-pro-max-comic-orange-s2de.jpg",
      "week_ago": null
-    },
-    {
-     "store": "macstore",
-     "price": 305699,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://www.macstore.com.np/iphone-17-pro-1-tb-price-in-nepal",
-     "title": "iPhone 17 Pro 1 TB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762242654_6909b05e5ce8b.webp",
-     "week_ago": 305699
     }
    ],
-   "lowest": 296799,
+   "lowest": 305699,
    "highest": 305699,
    "image": "images/models/iphone-17-pro.webp",
    "image_credit": "Image: Apple",
@@ -2808,64 +1574,10 @@
        "in_stock": true,
        "price": 305699,
        "url": "https://fatafatsewa.com/product-detail/iphone-17-pro-1tb-price-in-nepal?variant=785"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 296799,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 296799,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      }
-     ]
-    },
-    {
-     "colour": "Cosmic Orange",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 296799,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 296799,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
-      }
-     ]
-    },
-    {
-     "colour": "Deep Blue",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 296799,
-       "url": "https://hukut.com/apple-iphone-17-pro"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 296799,
-       "url": "https://gag-nepal.com/products/iphone-17-pro"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 6,
-    "low": 146500,
-    "median": 153000,
-    "high": 161500,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-air|256",
@@ -2873,17 +1585,6 @@
    "series": "Air",
    "storage_gb": 256,
    "offers": [
-    {
-     "store": "macstore",
-     "price": 190199,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://www.macstore.com.np/buy-iphone-17-air-256-gb-price-in-nepal",
-     "title": "iPhone 17 Air 256 GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762349248_690b50c042e2e.webp",
-     "week_ago": 190199
-    },
     {
      "store": "fatafatsewa",
      "price": 190699,
@@ -2894,28 +1595,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4712/iphone-17-air-cloud-white.jpg",
      "week_ago": null
-    },
-    {
-     "store": "gagstore",
-     "price": 190699,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-air",
-     "title": "iPhone 17 Air — 256GB — Cloud White",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a26334-9905-764b-896c-0e3f0a127ccc/sky.webp",
-     "week_ago": 183999
-    },
-    {
-     "store": "hukut",
-     "price": 190699,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-air",
-     "title": "Apple iPhone Air – 12/256GB, Sky Blue",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-air",
-     "week_ago": 190699
     },
     {
      "store": "olizstore",
@@ -2941,7 +1620,7 @@
      "storage_assumed": true
     }
    ],
-   "lowest": 190199,
+   "lowest": 190699,
    "highest": 190699,
    "image": "images/models/iphone-air.webp",
    "image_credit": "Image: Apple",
@@ -2991,64 +1670,13 @@
      ]
     },
     {
-     "colour": "Cloud White",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 190699,
-       "url": "https://hukut.com/apple-iphone-air"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 190699,
-       "url": "https://gag-nepal.com/products/iphone-17-air"
-      }
-     ]
-    },
-    {
-     "colour": "Light Gold",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 190699,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
      "colour": "Sky Blue",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 190699,
-       "url": "https://hukut.com/apple-iphone-air"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 190699,
-       "url": "https://gag-nepal.com/products/iphone-17-air"
-      },
       {
        "store": "olizstore",
        "in_stock": false,
        "price": 190699,
        "url": "https://www.olizstore.com/iphone-air-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 190699,
-       "url": "https://hukut.com/apple-iphone-air"
       }
      ]
     }
@@ -3061,17 +1689,6 @@
    "storage_gb": 512,
    "offers": [
     {
-     "store": "gagstore",
-     "price": 208999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17-air",
-     "title": "iPhone 17 Air — 512GB — Cloud White",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a26334-9905-764b-896c-0e3f0a127ccc/sky.webp",
-     "week_ago": 208999
-    },
-    {
      "store": "fatafatsewa",
      "price": 232899,
      "old_price": null,
@@ -3081,20 +1698,9 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4713/iphone-17-air-cloud-white-igie.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 232899,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-air",
-     "title": "Apple iPhone Air – 12/512GB, Sky Blue",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-air",
-     "week_ago": 232899
     }
    ],
-   "lowest": 208999,
+   "lowest": 232899,
    "highest": 232899,
    "image": "images/models/iphone-air.webp",
    "image_credit": "Image: Apple",
@@ -3142,62 +1748,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-air-512gb?variant=807"
       }
      ]
-    },
-    {
-     "colour": "Cloud White",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 208999,
-       "url": "https://gag-nepal.com/products/iphone-17-air"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 232899,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
-     "colour": "Light Gold",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 232899,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
-     "colour": "Sky Blue",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 208999,
-       "url": "https://gag-nepal.com/products/iphone-17-air"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 232899,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 232899,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
     }
    ]
   },
@@ -3217,17 +1767,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4714/iphone-17-air-cloud-white-htbo.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 275099,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-air",
-     "title": "Apple iPhone Air – Sky Blue, 12/1TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-air",
-     "week_ago": 275099
     }
    ],
    "lowest": 275099,
@@ -3278,50 +1817,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-air-1-tb?variant=811"
       }
      ]
-    },
-    {
-     "colour": "Cloud White",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 275099,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
-     "colour": "Light Gold",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 275099,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
-     "colour": "Sky Blue",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 275099,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 275099,
-       "url": "https://hukut.com/apple-iphone-air"
-      }
-     ]
     }
    ]
   },
@@ -3341,39 +1836,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4710/iphone-17-black.jpg",
      "week_ago": null
-    },
-    {
-     "store": "macstore",
-     "price": 185499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-17-256-gb-price-in-nepal",
-     "title": "iPhone 17 256 GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1762157819_690864fbd6aaa.webp",
-     "week_ago": 173499
-    },
-    {
-     "store": "gagstore",
-     "price": 185599,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/iphone-17",
-     "title": "iPhone 17 — 8GB/256GB — Lavender Purple",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc351-7a95-7c87-90c6-3de0a7a3f385/iphone-17%20all%20colors.png",
-     "week_ago": 173499
-    },
-    {
-     "store": "hukut",
-     "price": 185599,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17",
-     "title": "Apple iPhone 17 – Sage, 8/256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17",
-     "week_ago": 173499
     },
     {
      "store": "olizstore",
@@ -3414,18 +1876,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-17-256-gb-price-in-nepal?variant=798"
       },
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://gag-nepal.com/products/iphone-17"
-      },
-      {
        "store": "olizstore",
        "in_stock": false,
        "price": 185599,
@@ -3459,22 +1909,10 @@
      "colour": "Lavender",
      "stores": [
       {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 185599,
-       "url": "https://gag-nepal.com/products/iphone-17"
-      },
-      {
        "store": "olizstore",
        "in_stock": true,
        "price": 185599,
        "url": "https://www.olizstore.com/iphone-17-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://hukut.com/apple-iphone-17"
       }
      ]
     },
@@ -3486,18 +1924,6 @@
        "in_stock": true,
        "price": 185599,
        "url": "https://www.olizstore.com/iphone-17-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://gag-nepal.com/products/iphone-17"
       }
      ]
     },
@@ -3509,18 +1935,6 @@
        "in_stock": true,
        "price": 185599,
        "url": "https://www.olizstore.com/iphone-17-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://gag-nepal.com/products/iphone-17"
       }
      ]
     },
@@ -3538,30 +1952,10 @@
        "in_stock": true,
        "price": 185599,
        "url": "https://www.olizstore.com/iphone-17-price-in-nepal"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 185599,
-       "url": "https://gag-nepal.com/products/iphone-17"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 119999,
-    "median": 135000,
-    "high": 135000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-17|512",
@@ -3579,28 +1973,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4711/iphone-17-white-4acx.jpg",
      "week_ago": null
-    },
-    {
-     "store": "gagstore",
-     "price": 215699,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-17",
-     "title": "iPhone 17 — 8GB/512GB — Black",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc351-7a95-7c87-90c6-3de0a7a3f385/iphone-17%20all%20colors.png",
-     "week_ago": 215699
-    },
-    {
-     "store": "hukut",
-     "price": 215699,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17",
-     "title": "Apple iPhone 17 – 8/512GB, Lavender",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17",
-     "week_ago": 215699
     }
    ],
    "lowest": 215699,
@@ -3616,18 +1988,6 @@
        "in_stock": true,
        "price": 215699,
        "url": "https://fatafatsewa.com/product-detail/iphone-17-512-gb-price-in-nepal?variant=802"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://gag-nepal.com/products/iphone-17"
       }
      ]
     },
@@ -3661,121 +2021,17 @@
        "in_stock": true,
        "price": 215699,
        "url": "https://fatafatsewa.com/product-detail/iphone-17-512-gb-price-in-nepal?variant=799"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://gag-nepal.com/products/iphone-17"
-      }
-     ]
-    },
-    {
-     "colour": "Lavender",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://gag-nepal.com/products/iphone-17"
-      }
-     ]
-    },
-    {
-     "colour": "Mist Blue",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://gag-nepal.com/products/iphone-17"
-      }
-     ]
-    },
-    {
-     "colour": "Sage",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://hukut.com/apple-iphone-17"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 215699,
-       "url": "https://gag-nepal.com/products/iphone-17"
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 119999,
-    "median": 135000,
-    "high": 135000,
-    "all_sizes": true
-   }
+   ]
   },
   {
-   "key": "iphone-17e|256",
+   "key": "iphone-17e|na",
    "model": "iPhone 17e",
    "series": "17e",
-   "storage_gb": 256,
+   "storage_gb": null,
    "offers": [
-    {
-     "store": "macstore",
-     "price": 132000,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-17e-256gb-price-in-nepal",
-     "title": "iPhone 17e 256GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1789462363_6aa9075b3c38f.webp",
-     "week_ago": 132000
-    },
-    {
-     "store": "gagstore",
-     "price": 132499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/apple-iphone-17e",
-     "title": "Apple iPhone 17e — Black — 256GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633a-54f5-7972-b2ca-daab5bf7663c/iphone%2017e%20all%20colors.webp",
-     "week_ago": 132499
-    },
-    {
-     "store": "hukut",
-     "price": 132499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17e",
-     "title": "Apple iPhone 17e – Pink, 8/256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17e",
-     "week_ago": 132499
-    },
     {
      "store": "evostore",
      "price": 132499,
@@ -3785,8 +2041,7 @@
      "title": "iPhone 17e",
      "last_seen": "2026-12-24T06:19:27+00:00",
      "image": "https://evostore.com.np/image/cache/catalog/iPhone%2017e/iPhone_17e_Soft_Pink_PDP_Image_Position_1__SEA-EN-500x500.jpg",
-     "week_ago": 132499,
-     "storage_assumed": true
+     "week_ago": 132499
     },
     {
      "store": "olizstore",
@@ -3797,172 +2052,12 @@
      "title": "iPhone 17e",
      "last_seen": "2026-12-24T06:20:57+00:00",
      "image": "https://cdn2.blanxer.com/682feff88c633f25b4c7ce32/hero_image/69f30acb4ef88edb44eaa819.webp",
-     "week_ago": 132499,
-     "storage_assumed": true
+     "week_ago": 132499
     }
    ],
-   "lowest": 132000,
+   "lowest": 132499,
    "highest": 132499,
-   "image": "https://admin.macstore.com.np/storage/images/main/1789462363_6aa9075b3c38f.webp",
-   "colours": [
-    {
-     "colour": "Black",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 132499,
-       "url": "https://gag-nepal.com/products/apple-iphone-17e"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 132499,
-       "url": "https://hukut.com/apple-iphone-17e"
-      }
-     ]
-    },
-    {
-     "colour": "Pink",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 132499,
-       "url": "https://gag-nepal.com/products/apple-iphone-17e"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 132499,
-       "url": "https://hukut.com/apple-iphone-17e"
-      }
-     ]
-    },
-    {
-     "colour": "White",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 132499,
-       "url": "https://gag-nepal.com/products/apple-iphone-17e"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 132499,
-       "url": "https://hukut.com/apple-iphone-17e"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "iphone-17e|512",
-   "model": "iPhone 17e",
-   "series": "17e",
-   "storage_gb": 512,
-   "offers": [
-    {
-     "store": "macstore",
-     "price": 174499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-17e-512gb-price-in-nepal",
-     "title": "iPhone 17e 512GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1789461852_6aa9055c18ec3.webp",
-     "week_ago": 174499
-    },
-    {
-     "store": "gagstore",
-     "price": 175099,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://gag-nepal.com/products/apple-iphone-17e",
-     "title": "Apple iPhone 17e — Black — 512GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/01a2633a-54f5-7972-b2ca-daab5bf7663c/iphone%2017e%20all%20colors.webp",
-     "week_ago": 175099
-    },
-    {
-     "store": "hukut",
-     "price": 175099,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-17e",
-     "title": "Apple iPhone 17e – 8/512GB, Pink",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-17e",
-     "week_ago": 175099
-    }
-   ],
-   "lowest": 174499,
-   "highest": 175099,
-   "image": "https://admin.macstore.com.np/storage/images/main/1789461852_6aa9055c18ec3.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 168000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/iphone-17e-512gb-brand-new-in-it-ur/987295D8-03FE-4C4B-B845-C303BF0556BA",
-     "title": "iPhone 17e | 512GB | Brand New",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
-   "colours": [
-    {
-     "colour": "Black",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 175099,
-       "url": "https://gag-nepal.com/products/apple-iphone-17e"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 175099,
-       "url": "https://hukut.com/apple-iphone-17e"
-      }
-     ]
-    },
-    {
-     "colour": "Pink",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 175099,
-       "url": "https://gag-nepal.com/products/apple-iphone-17e"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 175099,
-       "url": "https://hukut.com/apple-iphone-17e"
-      }
-     ]
-    },
-    {
-     "colour": "White",
-     "stores": [
-      {
-       "store": "gagstore",
-       "in_stock": true,
-       "price": 175099,
-       "url": "https://gag-nepal.com/products/apple-iphone-17e"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 175099,
-       "url": "https://hukut.com/apple-iphone-17e"
-      }
-     ]
-    }
-   ]
+   "image": "https://evostore.com.np/image/cache/catalog/iPhone%2017e/iPhone_17e_Soft_Pink_PDP_Image_Position_1__SEA-EN-500x500.jpg"
   },
   {
    "key": "iphone-16-pro-max|256",
@@ -3980,21 +2075,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4067/iphone-16-pro-desert-titanium-j9sp.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 207000,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro-max",
-     "title": "Apple iPhone 16 Pro Max – Natural Titanium, 256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro-max",
-     "week_ago": 207000
     }
    ],
    "lowest": 197000,
-   "highest": 207000,
+   "highest": 197000,
    "image": "images/models/iphone-16-pro-max.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -4006,28 +2090,6 @@
        "in_stock": false,
        "price": 197000,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-256gb-price-in-nepal?variant=672"
-      }
-     ]
-    },
-    {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 207000,
-       "url": "https://hukut.com/iphone-16-pro-max"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 207000,
-       "url": "https://hukut.com/iphone-16-pro-max"
       }
      ]
     },
@@ -4050,12 +2112,6 @@
        "in_stock": false,
        "price": 197000,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-256gb-price-in-nepal?variant=674"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 207000,
-       "url": "https://hukut.com/iphone-16-pro-max"
       }
      ]
     },
@@ -4069,17 +2125,6 @@
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-256gb-price-in-nepal?variant=673"
       }
      ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 207000,
-       "url": "https://hukut.com/iphone-16-pro-max"
-      }
-     ]
     }
    ]
   },
@@ -4089,17 +2134,6 @@
    "series": "16",
    "storage_gb": 512,
    "offers": [
-    {
-     "store": "hukut",
-     "price": 235499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro-max",
-     "title": "Apple iPhone 16 Pro Max – 512GB, White Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro-max",
-     "week_ago": 235499
-    },
     {
      "store": "fatafatsewa",
      "price": 235500,
@@ -4112,7 +2146,7 @@
      "week_ago": null
     }
    ],
-   "lowest": 235499,
+   "lowest": 235500,
    "highest": 235500,
    "image": "images/models/iphone-16-pro-max.webp",
    "image_credit": "Image: Apple",
@@ -4125,28 +2159,6 @@
        "in_stock": false,
        "price": 235500,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-512gb-price-in-nepal?variant=676"
-      }
-     ]
-    },
-    {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 245500,
-       "url": "https://hukut.com/iphone-16-pro-max"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 245500,
-       "url": "https://hukut.com/iphone-16-pro-max"
       }
      ]
     },
@@ -4169,12 +2181,6 @@
        "in_stock": false,
        "price": 235500,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-512gb-price-in-nepal?variant=678"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 245500,
-       "url": "https://hukut.com/iphone-16-pro-max"
       }
      ]
     },
@@ -4186,17 +2192,6 @@
        "in_stock": false,
        "price": 235500,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-512gb-price-in-nepal?variant=677"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 235499,
-       "url": "https://hukut.com/iphone-16-pro-max"
       }
      ]
     }
@@ -4218,17 +2213,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4069/iphone-16-pro-desert-titanium-jqhl.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 284000,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro-max",
-     "title": "Apple iPhone 16 Pro Max – 1TB, Desert Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro-max",
-     "week_ago": 284000
     }
    ],
    "lowest": 284000,
@@ -4248,28 +2232,6 @@
      ]
     },
     {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 284000,
-       "url": "https://hukut.com/iphone-16-pro-max"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 284000,
-       "url": "https://hukut.com/iphone-16-pro-max"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
       {
@@ -4283,12 +2245,6 @@
     {
      "colour": "Natural Titanium",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 284000,
-       "url": "https://hukut.com/iphone-16-pro-max"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4305,17 +2261,6 @@
        "in_stock": false,
        "price": 284000,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-max-1tb-price-in-nepal?variant=681"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 284000,
-       "url": "https://hukut.com/iphone-16-pro-max"
       }
      ]
     }
@@ -4337,17 +2282,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4063/iphone-16-pro-desert-titanium-m8bo.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 168700,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro",
-     "title": "Apple iPhone 16 Pro – 8GB+128GB, Desert Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro",
-     "week_ago": 168700
     }
    ],
    "lowest": 168700,
@@ -4367,28 +2301,6 @@
      ]
     },
     {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168700,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168700,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
       {
@@ -4402,12 +2314,6 @@
     {
      "colour": "Natural Titanium",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168700,
-       "url": "https://hukut.com/iphone-16-pro"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4424,17 +2330,6 @@
        "in_stock": false,
        "price": 168700,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-128gb-price-in-nepal?variant=657"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168700,
-       "url": "https://hukut.com/iphone-16-pro"
       }
      ]
     }
@@ -4456,17 +2351,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4064/iphone-16-pro-desert-titanium-vxww.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 188200,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro",
-     "title": "Apple iPhone 16 Pro – 8GB+256GB, Desert Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro",
-     "week_ago": 188200
     }
    ],
    "lowest": 188200,
@@ -4486,28 +2370,6 @@
      ]
     },
     {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 188200,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 188200,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
       {
@@ -4521,12 +2383,6 @@
     {
      "colour": "Natural Titanium",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 188200,
-       "url": "https://hukut.com/iphone-16-pro"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4543,17 +2399,6 @@
        "in_stock": false,
        "price": 188200,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-256gb-price-in-nepal?variant=661"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 188200,
-       "url": "https://hukut.com/iphone-16-pro"
       }
      ]
     }
@@ -4575,17 +2420,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4065/iphone-16-pro-desert-titanium-owzj.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 226600,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro",
-     "title": "Apple iPhone 16 Pro – Desert Titanium, 8GB+512GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro",
-     "week_ago": 226600
     }
    ],
    "lowest": 226600,
@@ -4605,28 +2439,6 @@
      ]
     },
     {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 226600,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 226600,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
       {
@@ -4640,12 +2452,6 @@
     {
      "colour": "Natural Titanium",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 226600,
-       "url": "https://hukut.com/iphone-16-pro"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4662,17 +2468,6 @@
        "in_stock": false,
        "price": 226600,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-512gb-price-in-nepal?variant=665"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 226600,
-       "url": "https://hukut.com/iphone-16-pro"
       }
      ]
     }
@@ -4694,17 +2489,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4066/iphone-16-pro-desert-titanium-etgi.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 265200,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-pro",
-     "title": "Apple iPhone 16 Pro – Desert Titanium, 8GB+1TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-pro",
-     "week_ago": 265200
     }
    ],
    "lowest": 265200,
@@ -4724,28 +2508,6 @@
      ]
     },
     {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 265200,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
-     "colour": "Desert Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 265200,
-       "url": "https://hukut.com/iphone-16-pro"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
       {
@@ -4759,12 +2521,6 @@
     {
      "colour": "Natural Titanium",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 265200,
-       "url": "https://hukut.com/iphone-16-pro"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4781,17 +2537,6 @@
        "in_stock": false,
        "price": 265200,
        "url": "https://fatafatsewa.com/product-detail/iphone-16-pro-1tb-price-in-nepal?variant=669"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 265200,
-       "url": "https://hukut.com/iphone-16-pro"
       }
      ]
     }
@@ -4813,17 +2558,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4062/iphone-16-blue-ouvt.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 149600,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-plus",
-     "title": "Apple iPhone 16 Plus – 8GB+128GB, Ultramarine",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-plus",
-     "week_ago": 149600
     }
    ],
    "lowest": 149600,
@@ -4834,12 +2568,6 @@
     {
      "colour": "Black",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149600,
-       "url": "https://hukut.com/iphone-16-plus"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4874,12 +2602,6 @@
      "colour": "Pink",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149600,
-       "url": "https://hukut.com/iphone-16-plus"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 149600,
@@ -4888,36 +2610,8 @@
      ]
     },
     {
-     "colour": "Teal",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149600,
-       "url": "https://hukut.com/iphone-16-plus"
-      }
-     ]
-    },
-    {
-     "colour": "Ultramarine",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149600,
-       "url": "https://hukut.com/iphone-16-plus"
-      }
-     ]
-    },
-    {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149600,
-       "url": "https://hukut.com/iphone-16-plus"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -4926,15 +2620,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 10,
-    "low": 97000,
-    "median": 98000,
-    "high": 110000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-16-plus|256",
@@ -4952,17 +2638,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4061/iphone-16-blue-q8pa.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 168200,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-plus",
-     "title": "Apple iPhone 16 Plus – 8GB+256GB, Ultramarine",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-plus",
-     "week_ago": 168200
     }
    ],
    "lowest": 168200,
@@ -4973,12 +2648,6 @@
     {
      "colour": "Black",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168200,
-       "url": "https://hukut.com/iphone-16-plus"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -5013,12 +2682,6 @@
      "colour": "Pink",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168200,
-       "url": "https://hukut.com/iphone-16-plus"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 168200,
@@ -5027,36 +2690,8 @@
      ]
     },
     {
-     "colour": "Teal",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168200,
-       "url": "https://hukut.com/iphone-16-plus"
-      }
-     ]
-    },
-    {
-     "colour": "Ultramarine",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168200,
-       "url": "https://hukut.com/iphone-16-plus"
-      }
-     ]
-    },
-    {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 168200,
-       "url": "https://hukut.com/iphone-16-plus"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -5065,15 +2700,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 10,
-    "low": 97000,
-    "median": 98000,
-    "high": 110000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-16-plus|512",
@@ -5091,17 +2718,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4060/iphone-16-in-green-ypec.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 205600,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16-plus",
-     "title": "Apple iPhone 16 Plus – 8GB+512GB, Ultramarine",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16-plus",
-     "week_ago": 205600
     }
    ],
    "lowest": 205600,
@@ -5117,12 +2733,6 @@
        "in_stock": true,
        "price": 205600,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-plus-512gb-price-in-nepal?variant=641"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 205600,
-       "url": "https://hukut.com/iphone-16-plus"
       }
      ]
     },
@@ -5145,12 +2755,6 @@
        "in_stock": true,
        "price": 205600,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-plus-512gb-price-in-nepal?variant=642"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 205600,
-       "url": "https://hukut.com/iphone-16-plus"
       }
      ]
     },
@@ -5162,12 +2766,6 @@
        "in_stock": true,
        "price": 205600,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-plus-512gb-price-in-nepal?variant=643"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 205600,
-       "url": "https://hukut.com/iphone-16-plus"
       }
      ]
     },
@@ -5181,38 +2779,8 @@
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-plus-512gb-price-in-nepal?variant=640"
       }
      ]
-    },
-    {
-     "colour": "Teal",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 205600,
-       "url": "https://hukut.com/iphone-16-plus"
-      }
-     ]
-    },
-    {
-     "colour": "Ultramarine",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 205600,
-       "url": "https://hukut.com/iphone-16-plus"
-      }
-     ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 10,
-    "low": 97000,
-    "median": 98000,
-    "high": 110000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-16|128",
@@ -5220,28 +2788,6 @@
    "series": "16",
    "storage_gb": 128,
    "offers": [
-    {
-     "store": "gagstore",
-     "price": 165099,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-16",
-     "title": "iPhone 16 — Black — 128GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc343-aa3e-7136-b989-c12027c48f42/product_image-img_0672-7304.webp",
-     "week_ago": 146599
-    },
-    {
-     "store": "hukut",
-     "price": 165099,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16",
-     "title": "Apple iPhone 16 – 8GB+128GB, Ultramarine",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16",
-     "week_ago": 146599
-    },
     {
      "store": "evostore",
      "price": 165099,
@@ -5267,17 +2813,6 @@
      "storage_assumed": true
     },
     {
-     "store": "macstore",
-     "price": 167499,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-16-price-in-nepal",
-     "title": "iPhone 16 128GB",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1747811781_682d7dc552092.webp",
-     "week_ago": 146099
-    },
-    {
      "store": "fatafatsewa",
      "price": 167599,
      "old_price": null,
@@ -5292,32 +2827,11 @@
    "lowest": 165099,
    "highest": 167599,
    "image": "images/models/iphone-16.webp",
-   "market": [
-    {
-     "store": "hamrobazar",
-     "price": 135000,
-     "url": "https://hamrobazaar.com/detail/mobile-phone-handsets/original-brand-new-apple-iphone-16-128gb-in-ra-du/83F26BDF-A9F2-4E49-89EC-A745945CA6B0",
-     "title": "Original Brand New Apple iPhone 16 128GB",
-     "last_seen": "2026-12-23T23:28:46+00:00"
-    }
-   ],
    "image_credit": "Image: Apple",
    "colours": [
     {
      "colour": "Black",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://hukut.com/iphone-16"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://gag-nepal.com/products/iphone-16"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -5352,18 +2866,6 @@
      "colour": "Pink",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://hukut.com/iphone-16"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://gag-nepal.com/products/iphone-16"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 167599,
@@ -5372,54 +2874,8 @@
      ]
     },
     {
-     "colour": "Teal",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://hukut.com/iphone-16"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://gag-nepal.com/products/iphone-16"
-      }
-     ]
-    },
-    {
-     "colour": "Ultramarine",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://hukut.com/iphone-16"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://gag-nepal.com/products/iphone-16"
-      }
-     ]
-    },
-    {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://hukut.com/iphone-16"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 165099,
-       "url": "https://gag-nepal.com/products/iphone-16"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -5446,17 +2902,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4058/iphone-16-blue-9rs6.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 149000,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16",
-     "title": "Apple iPhone 16 – 8GB+256GB, Ultramarine",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16",
-     "week_ago": 149000
     }
    ],
    "lowest": 149000,
@@ -5467,12 +2912,6 @@
     {
      "colour": "Black",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149000,
-       "url": "https://hukut.com/iphone-16"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -5507,12 +2946,6 @@
      "colour": "Pink",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149000,
-       "url": "https://hukut.com/iphone-16"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 149000,
@@ -5521,36 +2954,8 @@
      ]
     },
     {
-     "colour": "Teal",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149000,
-       "url": "https://hukut.com/iphone-16"
-      }
-     ]
-    },
-    {
-     "colour": "Ultramarine",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149000,
-       "url": "https://hukut.com/iphone-16"
-      }
-     ]
-    },
-    {
      "colour": "White",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 149000,
-       "url": "https://hukut.com/iphone-16"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -5577,17 +2982,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4059/iphone-16-blue-jnry.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 186500,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-16",
-     "title": "Apple iPhone 16 – 8GB+512GB, Ultramarine",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-16",
-     "week_ago": 186500
     }
    ],
    "lowest": 186500,
@@ -5603,12 +2997,6 @@
        "in_stock": true,
        "price": 186500,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-512gb-price-in-nepal?variant=636"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 186500,
-       "url": "https://hukut.com/iphone-16"
       }
      ]
     },
@@ -5642,12 +3030,6 @@
        "in_stock": true,
        "price": 186500,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-512gb-price-in-nepal?variant=637"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 186500,
-       "url": "https://hukut.com/iphone-16"
       }
      ]
     },
@@ -5659,34 +3041,6 @@
        "in_stock": true,
        "price": 186500,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-16-512gb-price-in-nepal?variant=638"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 186500,
-       "url": "https://hukut.com/iphone-16"
-      }
-     ]
-    },
-    {
-     "colour": "Teal",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 186500,
-       "url": "https://hukut.com/iphone-16"
-      }
-     ]
-    },
-    {
-     "colour": "Ultramarine",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 186500,
-       "url": "https://hukut.com/iphone-16"
       }
      ]
     }
@@ -5708,18 +3062,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/4391/iphone-16e-black.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 105999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-16e",
-     "title": "Apple iPhone 16e",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://cdn.hukut.com/iPhone-16e-Black-Price-in-Nepal.png1744176698433",
-     "week_ago": 105999,
-     "storage_assumed": true
     }
    ],
    "lowest": 105999,
@@ -5748,15 +3090,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 5,
-    "low": 69999,
-    "median": 85000,
-    "high": 85000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-16e|256",
@@ -5802,15 +3136,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 5,
-    "low": 69999,
-    "median": 85000,
-    "high": 85000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-16e|512",
@@ -5856,15 +3182,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 5,
-    "low": 69999,
-    "median": 85000,
-    "high": 85000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-15-pro-max|256",
@@ -5882,21 +3200,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3397/iphone-15-pro-max-white-titanium-backside.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 233499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal",
-     "title": "Apple iPhone 15 Pro Max – Natural Titanium, 256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-max-price-in-nepal",
-     "week_ago": 233499
     }
    ],
    "lowest": 205999,
-   "highest": 233499,
+   "highest": 205999,
    "image": "images/models/iphone-15-pro-max.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -5908,12 +3215,6 @@
        "in_stock": false,
        "price": 205999,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-256gb-price-in-nepal?variant=526"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -5925,12 +3226,6 @@
        "in_stock": false,
        "price": 205999,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-256gb-price-in-nepal?variant=525"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -5942,12 +3237,6 @@
        "in_stock": false,
        "price": 205999,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-256gb-price-in-nepal?variant=527"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -5959,12 +3248,6 @@
        "in_stock": false,
        "price": 205999,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-256gb-price-in-nepal?variant=524"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     }
@@ -5986,21 +3269,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3404/iphone-15-pro-max-white-titanium-backside-5e33.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 271499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal",
-     "title": "Apple iPhone 15 Pro Max – Natural Titanium, 512GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-max-price-in-nepal",
-     "week_ago": 271499
     }
    ],
    "lowest": 252100,
-   "highest": 271499,
+   "highest": 252100,
    "image": "images/models/iphone-15-pro-max.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6012,12 +3284,6 @@
        "in_stock": false,
        "price": 252100,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-512gb-price-in-nepal?variant=534"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 271499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -6029,12 +3295,6 @@
        "in_stock": false,
        "price": 252100,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-512gb-price-in-nepal?variant=533"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 271499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -6046,12 +3306,6 @@
        "in_stock": false,
        "price": 252100,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-512gb-price-in-nepal?variant=535"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 271499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -6063,12 +3317,6 @@
        "in_stock": false,
        "price": 252100,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-512gb-price-in-nepal?variant=532"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 271499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     }
@@ -6090,21 +3338,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3405/iphone-15-pro-max-white-titanium-backside-2qj4.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 309499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal",
-     "title": "Apple iPhone 15 Pro Max – Natural Titanium, 1TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-max-price-in-nepal",
-     "week_ago": 309499
     }
    ],
    "lowest": 281300,
-   "highest": 309499,
+   "highest": 281300,
    "image": "images/models/iphone-15-pro-max.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6116,12 +3353,6 @@
        "in_stock": false,
        "price": 281300,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-1tb-price-in-nepal?variant=538"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 309499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -6133,12 +3364,6 @@
        "in_stock": false,
        "price": 281300,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-1tb-price-in-nepal?variant=537"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 309499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -6150,12 +3375,6 @@
        "in_stock": false,
        "price": 281300,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-1tb-price-in-nepal?variant=539"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 309499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     },
@@ -6167,12 +3386,6 @@
        "in_stock": false,
        "price": 281300,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-max-1tb-price-in-nepal?variant=536"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 309499,
-       "url": "https://hukut.com/iphone-15-pro-max-price-in-nepal"
       }
      ]
     }
@@ -6194,21 +3407,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3418/iphone-15-pro-max-white-titanium-backside-wqf3.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 195499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-price-in-nepal",
-     "title": "Apple iPhone 15 Pro – 128GB, Natural Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-price-in-nepal",
-     "week_ago": 195499
     }
    ],
    "lowest": 168299,
-   "highest": 195499,
+   "highest": 168299,
    "image": "images/models/iphone-15-pro.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6220,12 +3422,6 @@
        "in_stock": false,
        "price": 168299,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-128gb-price-in-nepal?variant=542"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6237,12 +3433,6 @@
        "in_stock": false,
        "price": 168299,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-128gb-price-in-nepal?variant=541"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6254,12 +3444,6 @@
        "in_stock": false,
        "price": 168299,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-128gb-price-in-nepal?variant=543"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6271,12 +3455,6 @@
        "in_stock": false,
        "price": 168299,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-128gb-price-in-nepal?variant=540"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     }
@@ -6298,21 +3476,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3419/iphone-15-pro-max-white-titanium-backside-rsty.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 214499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-price-in-nepal",
-     "title": "Apple iPhone 15 Pro – 256GB, Natural Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-price-in-nepal",
-     "week_ago": 214499
     }
    ],
    "lowest": 187199,
-   "highest": 214499,
+   "highest": 187199,
    "image": "images/models/iphone-15-pro.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6324,12 +3491,6 @@
        "in_stock": false,
        "price": 187199,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-256gb-price-in-nepal?variant=546"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6341,12 +3502,6 @@
        "in_stock": false,
        "price": 187199,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-256gb-price-in-nepal?variant=545"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6358,12 +3513,6 @@
        "in_stock": false,
        "price": 187199,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-256gb-price-in-nepal?variant=547"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6375,12 +3524,6 @@
        "in_stock": false,
        "price": 187199,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-256gb-price-in-nepal?variant=544"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     }
@@ -6402,21 +3545,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3420/iphone-15-pro-max-white-titanium-backside-jia1.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 253499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-price-in-nepal",
-     "title": "Apple iPhone 15 Pro – 512GB, Natural Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-price-in-nepal",
-     "week_ago": 253499
     }
    ],
    "lowest": 224799,
-   "highest": 253499,
+   "highest": 224799,
    "image": "images/models/iphone-15-pro.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6428,12 +3560,6 @@
        "in_stock": false,
        "price": 224799,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-512gb-price-in-nepal?variant=550"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 253499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6445,12 +3571,6 @@
        "in_stock": false,
        "price": 224799,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-512gb-price-in-nepal?variant=549"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 253499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6462,12 +3582,6 @@
        "in_stock": false,
        "price": 224799,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-512gb-price-in-nepal?variant=551"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 253499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     },
@@ -6479,81 +3593,6 @@
        "in_stock": false,
        "price": 224799,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-pro-512gb-price-in-nepal?variant=548"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 253499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "iphone-15-pro|1024",
-   "model": "iPhone 15 Pro",
-   "series": "15",
-   "storage_gb": 1024,
-   "offers": [
-    {
-     "store": "hukut",
-     "price": 290499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-pro-price-in-nepal",
-     "title": "Apple iPhone 15 Pro – 1TB, Natural Titanium",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-pro-price-in-nepal",
-     "week_ago": 290499
-    }
-   ],
-   "lowest": 290499,
-   "highest": 290499,
-   "image": "images/models/iphone-15-pro.webp",
-   "image_credit": "Image: Apple",
-   "colours": [
-    {
-     "colour": "Black Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 290499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Blue Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 290499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Natural Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 290499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "White Titanium",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 290499,
-       "url": "https://hukut.com/iphone-15-pro-price-in-nepal"
       }
      ]
     }
@@ -6575,21 +3614,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3429/iphone-15-plus-in-black.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 176499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-plus-price-in-nepal",
-     "title": "Apple iPhone 15 Plus – Pink, 128GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-plus-price-in-nepal",
-     "week_ago": 176499
     }
    ],
    "lowest": 154200,
-   "highest": 176499,
+   "highest": 154200,
    "image": "images/models/iphone-15-plus.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6601,12 +3629,6 @@
        "in_stock": false,
        "price": 154200,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-plus-128gb-price-in-nepal?variant=552"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6618,12 +3640,6 @@
        "in_stock": false,
        "price": 154200,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-plus-128gb-price-in-nepal?variant=553"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6635,12 +3651,6 @@
        "in_stock": false,
        "price": 154200,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-plus-128gb-price-in-nepal?variant=555"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6652,12 +3662,6 @@
        "in_stock": false,
        "price": 154200,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-plus-128gb-price-in-nepal?variant=556"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6669,12 +3673,6 @@
        "in_stock": false,
        "price": 154200,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-plus-128gb-price-in-nepal?variant=554"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     }
@@ -6696,21 +3694,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3430/iphone-15-plus-in-black-8a1h.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 195499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-plus-price-in-nepal",
-     "title": "Apple iPhone 15 Plus – Pink, 256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-plus-price-in-nepal",
-     "week_ago": 195499
     }
    ],
    "lowest": 173000,
-   "highest": 195499,
+   "highest": 173000,
    "image": "images/models/iphone-15-plus.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6722,12 +3709,6 @@
        "in_stock": false,
        "price": 173000,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-256gb-price-in-nepal?variant=557"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6739,12 +3720,6 @@
        "in_stock": false,
        "price": 173000,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-256gb-price-in-nepal?variant=558"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6756,12 +3731,6 @@
        "in_stock": false,
        "price": 173000,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-256gb-price-in-nepal?variant=560"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6773,12 +3742,6 @@
        "in_stock": false,
        "price": 173000,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-256gb-price-in-nepal?variant=561"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6790,12 +3753,6 @@
        "in_stock": false,
        "price": 173000,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-256gb-price-in-nepal?variant=559"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 195499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     }
@@ -6817,21 +3774,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3431/iphone-15-plus-in-black-5vbh.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 233499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-plus-price-in-nepal",
-     "title": "Apple iPhone 15 Plus – Pink, 512GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-plus-price-in-nepal",
-     "week_ago": 233499
     }
    ],
    "lowest": 210800,
-   "highest": 233499,
+   "highest": 210800,
    "image": "images/models/iphone-15-plus.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -6843,12 +3789,6 @@
        "in_stock": false,
        "price": 210800,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-512gb-price-in-nepal?variant=562"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6860,12 +3800,6 @@
        "in_stock": false,
        "price": 210800,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-512gb-price-in-nepal?variant=563"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6877,12 +3811,6 @@
        "in_stock": false,
        "price": 210800,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-512gb-price-in-nepal?variant=565"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6894,12 +3822,6 @@
        "in_stock": false,
        "price": 210800,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-512gb-price-in-nepal?variant=566"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     },
@@ -6911,45 +3833,17 @@
        "in_stock": false,
        "price": 210800,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-plus-512gb-price-in-nepal?variant=564"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 233499,
-       "url": "https://hukut.com/iphone-15-plus-price-in-nepal"
       }
      ]
     }
    ]
   },
   {
-   "key": "iphone-15|128",
+   "key": "iphone-15|na",
    "model": "iPhone 15",
    "series": "15",
-   "storage_gb": 128,
+   "storage_gb": null,
    "offers": [
-    {
-     "store": "gagstore",
-     "price": 145999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://gag-nepal.com/products/iphone-15",
-     "title": "iPhone 15 — Blue — 128GB",
-     "last_seen": "2026-12-23T23:24:23+00:00",
-     "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc359-20bc-75e3-8ea2-5dda4b47aff0/iPhone%2015%20Blue.jpg",
-     "week_ago": 127499
-    },
-    {
-     "store": "hukut",
-     "price": 145999,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/iphone-15-price-in-nepal",
-     "title": "Apple iPhone 15 – 128GB, Black",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-price-in-nepal",
-     "week_ago": 127499
-    },
     {
      "store": "evostore",
      "price": 145999,
@@ -6959,8 +3853,7 @@
      "title": "iPhone 15",
      "last_seen": "2026-12-24T06:19:27+00:00",
      "image": "https://evostore.com.np/image/cache/catalog/ipho15-500x500.png",
-     "week_ago": 127499,
-     "storage_assumed": true
+     "week_ago": 127499
     },
     {
      "store": "olizstore",
@@ -6971,20 +3864,19 @@
      "title": "iPhone 15",
      "last_seen": "2026-12-24T06:20:57+00:00",
      "image": null,
-     "week_ago": 148299,
-     "storage_assumed": true
-    },
-    {
-     "store": "macstore",
-     "price": 148299,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://www.macstore.com.np/iphone-15-pink-128gb-price-in-nepal",
-     "title": "iPhone 15 128GB (MYWV3ZP/A-92)",
-     "last_seen": "2026-12-23T23:24:40+00:00",
-     "image": "https://admin.macstore.com.np/storage/images/main/1744462993_67fa64914231d.webp",
-     "week_ago": 127499
-    },
+     "week_ago": 148299
+    }
+   ],
+   "lowest": 145999,
+   "highest": 145999,
+   "image": "https://evostore.com.np/image/cache/catalog/ipho15-500x500.png"
+  },
+  {
+   "key": "iphone-15|128",
+   "model": "iPhone 15",
+   "series": "15",
+   "storage_gb": 128,
+   "offers": [
     {
      "store": "fatafatsewa",
      "price": 148300,
@@ -6997,30 +3889,18 @@
      "week_ago": null
     }
    ],
-   "lowest": 145999,
+   "lowest": 148300,
    "highest": 148300,
-   "image": "https://gag-s3.spydolabs.com/media/originals/uploads/media/019fc359-20bc-75e3-8ea2-5dda4b47aff0/iPhone%2015%20Blue.jpg",
+   "image": "https://img.fatafatsewa.com/products/3390/apple-iphone-15-blue-color-back-side.jpg",
    "colours": [
     {
      "colour": "Black",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": true,
-       "price": 145999,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": true,
        "price": 148300,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-128gb-price-in-nepal?variant=511"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://gag-nepal.com/products/iphone-15"
       }
      ]
     },
@@ -7032,18 +3912,6 @@
        "in_stock": true,
        "price": 148300,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-128gb-price-in-nepal?variant=510"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://gag-nepal.com/products/iphone-15"
       }
      ]
     },
@@ -7055,18 +3923,6 @@
        "in_stock": true,
        "price": 148300,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-128gb-price-in-nepal?variant=512"
-      },
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
-       "store": "gagstore",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://gag-nepal.com/products/iphone-15"
       }
      ]
     },
@@ -7074,39 +3930,14 @@
      "colour": "Green",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 148300,
        "url": "https://fatafatsewa.com/product-detail/iphone-15-128gb-price-in-nepal?variant=513"
       }
      ]
-    },
-    {
-     "colour": "Yellow",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 145999,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      }
-     ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 70999,
-    "median": 72999,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-15|256",
@@ -7124,17 +3955,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3391/apple-iphone-15-blue-color-back-side-5z8u.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 176499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-price-in-nepal",
-     "title": "Apple iPhone 15 – 256GB, Pink",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-price-in-nepal",
-     "week_ago": 176499
     }
    ],
    "lowest": 176499,
@@ -7144,12 +3964,6 @@
     {
      "colour": "Black",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7162,12 +3976,6 @@
      "colour": "Blue",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 176499,
@@ -7178,12 +3986,6 @@
     {
      "colour": "Green",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7196,39 +3998,14 @@
      "colour": "Pink",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 176499,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-256gb-price-in-nepal?variant=516"
       }
      ]
-    },
-    {
-     "colour": "Yellow",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 176499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      }
-     ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 70999,
-    "median": 72999,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-15|512",
@@ -7246,17 +4023,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/3392/apple-iphone-15-blue-color-back-side-dlvs.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 214499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-15-price-in-nepal",
-     "title": "Apple iPhone 15 – Pink, 512GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-15-price-in-nepal",
-     "week_ago": 214499
     }
    ],
    "lowest": 214499,
@@ -7266,12 +4032,6 @@
     {
      "colour": "Black",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7284,12 +4044,6 @@
      "colour": "Blue",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 214499,
@@ -7300,12 +4054,6 @@
     {
      "colour": "Green",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7318,39 +4066,14 @@
      "colour": "Pink",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 214499,
        "url": "https://fatafatsewa.com/product-detail/apple-iphone-15-512gb-price-in-nepal?variant=520"
       }
      ]
-    },
-    {
-     "colour": "Yellow",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 214499,
-       "url": "https://hukut.com/iphone-15-price-in-nepal"
-      }
-     ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 3,
-    "low": 70999,
-    "median": 72999,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-14-pro-max|128",
@@ -7368,17 +4091,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2187/iphone-14-pro-gold-y0gr.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 191990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal",
-     "title": "Apple iPhone 14 Pro Max – 128GB, Gold",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-max-price-in-nepal",
-     "week_ago": 191990
     }
    ],
    "lowest": 191990,
@@ -7398,25 +4110,8 @@
      ]
     },
     {
-     "colour": "Deep Purple",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 191990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 191990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7440,27 +4135,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 191990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 191990,
        "url": "https://fatafatsewa.com/product-detail/iphone-14-pro-max-128gb?variant=431"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 191990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
       }
      ]
     }
@@ -7482,17 +4160,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2186/iphone-14-pro-gold-fknf.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 210990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal",
-     "title": "Apple iPhone 14 Pro Max – Gold, 256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-max-price-in-nepal",
-     "week_ago": 210990
     }
    ],
    "lowest": 210990,
@@ -7512,25 +4179,8 @@
      ]
     },
     {
-     "colour": "Deep Purple",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 210990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 210990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7554,27 +4204,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 210990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 210990,
        "url": "https://fatafatsewa.com/product-detail/iphone-14-pro-max-256gb-price-in-nepal?variant=427"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 210990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
       }
      ]
     }
@@ -7596,17 +4229,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2185/iphone-14-pro-gold-7x9x.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 247990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal",
-     "title": "Apple iPhone 14 Pro Max – 512GB, Gold",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-max-price-in-nepal",
-     "week_ago": 247990
     }
    ],
    "lowest": 247990,
@@ -7626,25 +4248,8 @@
      ]
     },
     {
-     "colour": "Deep Purple",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 247990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 247990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7668,27 +4273,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 247990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 247990,
        "url": "https://fatafatsewa.com/product-detail/iphone-14-pro-max-512gb-price-in-nepal?variant=423"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 247990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
       }
      ]
     }
@@ -7710,17 +4298,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2184/iphone-14-pro-gold-sb6d.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 285990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal",
-     "title": "Apple iPhone 14 Pro Max – 1TB, Gold",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-max-price-in-nepal",
-     "week_ago": 285990
     }
    ],
    "lowest": 285990,
@@ -7740,25 +4317,8 @@
      ]
     },
     {
-     "colour": "Deep Purple",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 285990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      }
-     ]
-    },
-    {
      "colour": "Gold",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 285990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -7782,27 +4342,10 @@
      "colour": "Silver",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 285990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 285990,
        "url": "https://fatafatsewa.com/product-detail/iphone-14-pro-max-1tb-price-in-nepal?variant=419"
-      }
-     ]
-    },
-    {
-     "colour": "Space Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 285990,
-       "url": "https://hukut.com/apple-iphone-14-pro-max-price-in-nepal"
       }
      ]
     }
@@ -7824,21 +4367,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2155/iphone-14-pro-gold-orhq.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 180190,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-price-in-nepal",
-     "title": "Apple iphone 14 Pro – 128GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-price-in-nepal",
-     "week_ago": 180190
     }
    ],
    "lowest": 172990,
-   "highest": 180190,
+   "highest": 172990,
    "image": "images/models/iphone-14-pro.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -7886,15 +4418,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 74500,
-    "median": 75000,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-14-pro|256",
@@ -7912,21 +4436,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2158/iphone-14-pro-gold-lmma.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 198890,
-     "old_price": null,
-     "in_stock": true,
-     "url": "https://hukut.com/apple-iphone-14-pro-price-in-nepal",
-     "title": "Apple iphone 14 Pro – 256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-price-in-nepal",
-     "week_ago": 198890
     }
    ],
    "lowest": 191888,
-   "highest": 198890,
+   "highest": 191888,
    "image": "images/models/iphone-14-pro.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -7974,15 +4487,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 74500,
-    "median": 75000,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-14-pro|512",
@@ -8000,21 +4505,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2159/iphone-14-pro-gold-zomw.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 246990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-price-in-nepal",
-     "title": "Apple iphone 14 Pro – 512GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-price-in-nepal",
-     "week_ago": 246990
     }
    ],
    "lowest": 228990,
-   "highest": 246990,
+   "highest": 228990,
    "image": "images/models/iphone-14-pro.webp",
    "image_credit": "Image: Apple",
    "colours": [
@@ -8062,15 +4556,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 74500,
-    "median": 75000,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-14-pro|1024",
@@ -8088,17 +4574,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/2160/iphone-14-pro-gold-eqq9.jpg",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 284990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/apple-iphone-14-pro-price-in-nepal",
-     "title": "Apple iphone 14 Pro – 1TB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=apple-iphone-14-pro-price-in-nepal",
-     "week_ago": 284990
     }
    ],
    "lowest": 284990,
@@ -8150,15 +4625,7 @@
       }
      ]
     }
-   ],
-   "used": {
-    "store": "hamrobazar",
-    "ads": 4,
-    "low": 74500,
-    "median": 75000,
-    "high": 75000,
-    "all_sizes": true
-   }
+   ]
   },
   {
    "key": "iphone-14|128",
@@ -8178,17 +4645,6 @@
      "week_ago": null
     },
     {
-     "store": "hukut",
-     "price": 93499,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-14-price-in-nepal",
-     "title": "Apple iPhone 14 – Red, 128GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-14-price-in-nepal",
-     "week_ago": 93499
-    },
-    {
      "store": "olizstore",
      "price": 93499,
      "old_price": null,
@@ -8204,64 +4660,7 @@
    "lowest": 93499,
    "highest": 93499,
    "image": "images/models/iphone-14.webp",
-   "image_credit": "Image: Apple",
-   "colours": [
-    {
-     "colour": "Blue",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 93499,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Midnight",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 93499,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Purple",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 93499,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Red",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 93499,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Starlight",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 93499,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      }
-     ]
-    }
-   ]
+   "image_credit": "Image: Apple"
   },
   {
    "key": "iphone-14|256",
@@ -8269,17 +4668,6 @@
    "series": "14",
    "storage_gb": 256,
    "offers": [
-    {
-     "store": "hukut",
-     "price": 152989,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-14-price-in-nepal",
-     "title": "Apple iPhone 14 – Red, 256GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-14-price-in-nepal",
-     "week_ago": 152989
-    },
     {
      "store": "fatafatsewa",
      "price": 173990,
@@ -8292,7 +4680,7 @@
      "week_ago": null
     }
    ],
-   "lowest": 152989,
+   "lowest": 173990,
    "highest": 173990,
    "image": "images/models/iphone-14.webp",
    "image_credit": "Image: Apple",
@@ -8300,12 +4688,6 @@
     {
      "colour": "Blue",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 152989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -8318,12 +4700,6 @@
      "colour": "Midnight",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 152989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 173990,
@@ -8334,12 +4710,6 @@
     {
      "colour": "Purple",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 152989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -8352,12 +4722,6 @@
      "colour": "Red",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 152989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 173990,
@@ -8368,12 +4732,6 @@
     {
      "colour": "Starlight",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 152989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -8391,17 +4749,6 @@
    "storage_gb": 512,
    "offers": [
     {
-     "store": "hukut",
-     "price": 204989,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-14-price-in-nepal",
-     "title": "Apple iPhone 14 – 512GB, Red",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-14-price-in-nepal",
-     "week_ago": 204989
-    },
-    {
      "store": "fatafatsewa",
      "price": 209990,
      "old_price": null,
@@ -8413,7 +4760,7 @@
      "week_ago": null
     }
    ],
-   "lowest": 204989,
+   "lowest": 209990,
    "highest": 209990,
    "image": "images/models/iphone-14.webp",
    "image_credit": "Image: Apple",
@@ -8421,12 +4768,6 @@
     {
      "colour": "Blue",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 204989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -8439,12 +4780,6 @@
      "colour": "Midnight",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 204989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 209990,
@@ -8455,12 +4790,6 @@
     {
      "colour": "Purple",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 204989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -8473,12 +4802,6 @@
      "colour": "Red",
      "stores": [
       {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 204989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
-      {
        "store": "fatafatsewa",
        "in_stock": false,
        "price": 209990,
@@ -8489,12 +4812,6 @@
     {
      "colour": "Starlight",
      "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 204989,
-       "url": "https://hukut.com/iphone-14-price-in-nepal"
-      },
       {
        "store": "fatafatsewa",
        "in_stock": false,
@@ -8521,18 +4838,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/1928/iphone-13-pro-max-blue-v5to.png",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 191990,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-13-pro-max-price-in-nepal",
-     "title": "iPhone 13 Pro Max (6.7 inch , Super Retina XDR OLED, 120Hz, ProRes Video)\r\n",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://cdn.hukut.com/iPhone%2013%20Pro%20Max%20blue2.webp",
-     "week_ago": 191990,
-     "storage_assumed": true
     }
    ],
    "lowest": 191990,
@@ -8709,18 +5014,6 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/1932/iphone-13-pink-price-in-nepal-2021-yiqv.png",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 80399,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-13-price-in-nepal",
-     "title": "Apple iPhone 13",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://cdn.hukut.com/Apple%20iPhone%2013%20Midnight%202.webp",
-     "week_ago": 80399,
-     "storage_assumed": true
     }
    ],
    "lowest": 80399,
@@ -8985,22 +5278,10 @@
      "last_seen": "2026-12-24T06:25:13+00:00",
      "image": "https://img.fatafatsewa.com/products/6/iphone-12-price-in-nepal.png",
      "week_ago": null
-    },
-    {
-     "store": "hukut",
-     "price": 85100,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-12-128gb-price-in-nepal",
-     "title": "Apple iPhone 12",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://cdn.hukut.com/iPhone%2012%20Red.webp",
-     "week_ago": 85100,
-     "storage_assumed": true
     }
    ],
    "lowest": 85000,
-   "highest": 85100,
+   "highest": 85000,
    "image": "https://img.fatafatsewa.com/products/6/iphone-12-price-in-nepal.png"
   },
   {
@@ -9143,17 +5424,6 @@
    "storage_gb": 128,
    "offers": [
     {
-     "store": "hukut",
-     "price": 68999,
-     "old_price": null,
-     "in_stock": false,
-     "url": "https://hukut.com/iphone-11-price-in-nepal",
-     "title": "Apple iPhone 11 – White, 128GB",
-     "last_seen": "2026-12-23T23:19:55+00:00",
-     "image": "https://hukut.com/api/og?slug=iphone-11-price-in-nepal",
-     "week_ago": 68999
-    },
-    {
      "store": "fatafatsewa",
      "price": 69000,
      "old_price": null,
@@ -9165,78 +5435,10 @@
      "week_ago": null
     }
    ],
-   "lowest": 68999,
+   "lowest": 69000,
    "highest": 69000,
    "image": "images/models/iphone-11.webp",
-   "image_credit": "Image: Apple",
-   "colours": [
-    {
-     "colour": "Black",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 68999,
-       "url": "https://hukut.com/iphone-11-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Green",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 68999,
-       "url": "https://hukut.com/iphone-11-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Purple",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 68999,
-       "url": "https://hukut.com/iphone-11-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Red",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 68999,
-       "url": "https://hukut.com/iphone-11-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "White",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 68999,
-       "url": "https://hukut.com/iphone-11-price-in-nepal"
-      }
-     ]
-    },
-    {
-     "colour": "Yellow",
-     "stores": [
-      {
-       "store": "hukut",
-       "in_stock": false,
-       "price": 68999,
-       "url": "https://hukut.com/iphone-11-price-in-nepal"
-      }
-     ]
-    }
-   ]
+   "image_credit": "Image: Apple"
   },
   {
    "key": "iphone-se|64",
